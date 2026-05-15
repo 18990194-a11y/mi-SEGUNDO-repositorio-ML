@@ -1,3 +1,3 @@
 import streamlit as st
 
-st.wite("hola mundo")
+st.write("hola mundo")
